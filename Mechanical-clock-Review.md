@@ -6,3 +6,5 @@ Flowchart:
 <img width="914" height="1280" alt="image" src="https://github.com/user-attachments/assets/510460cd-11f0-481f-96a3-46b5fea89939" />
 3D OnShape Model of the Mechanical clock:
 <img width="774" height="707" alt="image" src="https://github.com/user-attachments/assets/cd08be7e-2b8a-42c5-b5bd-0bc7dcb26942" />
+<img width="775" height="690" alt="image" src="https://github.com/user-attachments/assets/25bd34fd-8cc5-4e93-bf96-f931407640c5" />
+<img width="622" height="698" alt="image" src="https://github.com/user-attachments/assets/054e946c-6f38-4d18-ab99-b33814037d8b" />
