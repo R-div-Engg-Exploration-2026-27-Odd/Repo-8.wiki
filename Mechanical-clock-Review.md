@@ -1,2 +1,6 @@
 Flowchart:
 <img width="914" height="1280" alt="image" src="https://github.com/user-attachments/assets/e5ec440e-9c0c-4111-9d6d-b1241b8e38a6" />
+2D diagrams of the model components:
+<img width="914" height="1280" alt="image" src="https://github.com/user-attachments/assets/0b4a88c1-1b55-4d7e-9a08-b1d3ad7a5d04" />
+<img width="914" height="1280" alt="image" src="https://github.com/user-attachments/assets/1e5e6700-1801-4914-ad9b-24cf8ab5c122" />
+<img width="914" height="1280" alt="image" src="https://github.com/user-attachments/assets/510460cd-11f0-481f-96a3-46b5fea89939" />
