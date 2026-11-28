@@ -10,9 +10,9 @@
 
 
 3-D model
-   Front 
+ 
 <img width="605" height="521" alt="image" src="https://github.com/user-attachments/assets/1c574d02-3f52-4e66-9a95-79451a999c6e" />
-  Backside
+
 <img width="647" height="615" alt="WhatsApp Image 2026-11-23 at 3 13 47 PM" src="https://github.com/user-attachments/assets/c393ae1f-229f-4b41-88ac-8b4287a3aef0" />
   
 <img width="392" height="606" alt="image" src="https://github.com/user-attachments/assets/8b5be77b-a645-49a3-998a-a6b810aca285" />
