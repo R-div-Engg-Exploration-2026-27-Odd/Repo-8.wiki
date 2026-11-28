@@ -1,9 +1,12 @@
+2D sketch 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/9d683170-e114-4696-8434-5567b1cdd3ae" />
+
 <img width="1132" height="1600" alt="aaa" src="https://github.com/user-attachments/assets/7b8d2132-2f10-4b6d-82d9-ef02404e6a73" />
 
 <img width="1145" height="1600" alt="image" src="https://github.com/user-attachments/assets/7bdee644-ed94-4d9d-95c7-197a1410ddc1" />
 
 <img width="1101" height="1600" alt="image" src="https://github.com/user-attachments/assets/6cc5a92c-bcdc-4599-b58e-ed3f231f1a6c" />
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/9d683170-e114-4696-8434-5567b1cdd3ae" />
+
 
 
 3-D model
